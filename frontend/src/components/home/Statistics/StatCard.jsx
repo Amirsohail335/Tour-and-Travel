@@ -21,7 +21,7 @@ const StatCard = ({ stat }) => {
       </h2>
 
       <p className="mt-3 text-lg font-medium text-slate-600">
-        {stat.title}
+        {stat.title || stat.label}
       </p>
     </motion.div>
   );

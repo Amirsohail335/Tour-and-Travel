@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import "swiper/css";
 import "swiper/css/pagination";
 
-import Button from "../../common/Button";
+import Button from "../../common/Button/Button";
 import Container from "../../common/Container";
 import HeroSearch from "./HeroSearch";
 import { heroSlides } from "./herodata";

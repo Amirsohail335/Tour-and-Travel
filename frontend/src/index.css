@@ -1,4 +1,4 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
 
 *,
 *::before,
@@ -39,4 +39,11 @@ h4,
 h5,
 h6 {
   font-family: "Poppins", sans-serif;
+} */
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0f4c81;
+  --color-secondary: #f4a261;
+  --color-accent: #14b8a6;
 }

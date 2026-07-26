@@ -7,6 +7,10 @@ import FlightBooking from "../../components/home/FlightBooking";
 import CyberServices from "../../components/home/CyberServices";
 import WhyChooseUs from "../../components/home/WhyChooseUs";
 import Statistics from "../../components/home/Statistics";
+import Testimonials from "../../components/home/Testimonials";
+import FAQ from "../../components/home/FAQ";
+import Gallery from "../../components/home/Gallery";
+import ContactCTA from "../../components/home/ContactCTA";
 
 const Home = () => {
   return (
@@ -20,6 +24,10 @@ const Home = () => {
       <CyberServices />
       <WhyChooseUs />
       <Statistics />
+      <Testimonials />
+      <Gallery />
+      <FAQ />
+      <ContactCTA />
     </>
   );
 };

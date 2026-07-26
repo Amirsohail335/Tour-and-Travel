@@ -47,3 +47,17 @@ h6 {
   --color-secondary: #f4a261;
   --color-accent: #14b8a6;
 }
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  background: #cbd5e1;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #d4af37;
+}
+
+.swiper {
+  overflow: visible;
+}

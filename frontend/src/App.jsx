@@ -4,6 +4,7 @@ import MainLayout from "./layouts/MainLayout";
 
 import Home from "./pages/Home/Home";
 import About from "./pages/About/About";
+import Packages from "./pages/Packages/Packages";
 // import Packages from "./pages/Packages/Packages";
 // import Flights from "./pages/Flights/Flights";
 // import Visa from "./pages/Visa/Visa";
@@ -16,7 +17,7 @@ function App() {
         <Route element={<MainLayout />}>
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
-          {/* <Route path="/packages" element={<Packages />} /> */}
+          <Route path="/packages" element={<Packages />} />
           {/* <Route path="/flights" element={<Flights />} /> */}
           {/* <Route path="/visa" element={<Visa />} /> */}
           {/* <Route path="/contact" element={<Contact />} /> */}

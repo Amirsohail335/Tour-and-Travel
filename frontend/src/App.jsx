@@ -6,9 +6,11 @@ import Home from "./pages/Home/Home";
 import About from "./pages/About/About";
 import Packages from "./pages/Packages/Packages";
 import PackageDetails from "./pages/PackageDetails/PackageDetails";
+// import VisaServices from "./pages/VisaServices/Visa";
+import Visa from "./pages/VisaServices/Visa";
 
-// import Flights from "./pages/Flights/Flights";
-// import Visa from "./pages/Visa/Visa";
+// import FlightBooking from "./pages/FlightBooking/FlightBooking";
+// import CyberServices from "./pages/CyberServices/CyberServices";
 // import Contact from "./pages/Contact/Contact";
 
 function App() {
@@ -16,19 +18,38 @@ function App() {
     <BrowserRouter>
       <Routes>
         <Route element={<MainLayout />}>
+          {/* Home */}
           <Route path="/" element={<Home />} />
+
+          {/* About */}
           <Route path="/about" element={<About />} />
+
+          {/* Packages */}
           <Route path="/packages" element={<Packages />} />
 
           {/* Package Details */}
-          <Route
-            path="/packages/:slug"
-            element={<PackageDetails />}
-          />
+          <Route path="/packages/:slug" element={<PackageDetails />} />
 
-          {/* <Route path="/flights" element={<Flights />} /> */}
-          {/* <Route path="/visa" element={<Visa />} /> */}
-          {/* <Route path="/contact" element={<Contact />} /> */}
+          {/* Visa Services */}
+          <Route path="/visa" element={<Visa/>} />
+
+          {/* Flight Booking */}
+          {/* <Route
+            path="/flight-booking"
+            element={<FlightBooking />}
+          /> */}
+
+          {/* Cyber Services */}
+          {/* <Route
+            path="/cyber-services"
+            element={<CyberServices />}
+          /> */}
+
+          {/* Contact */}
+          {/* <Route
+            path="/contact"
+            element={<Contact />}
+          /> */}
         </Route>
       </Routes>
     </BrowserRouter>

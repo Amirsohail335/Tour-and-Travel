@@ -8,6 +8,7 @@ import Packages from "./pages/Packages/Packages";
 import PackageDetails from "./pages/PackageDetails/PackageDetails";
 // import VisaServices from "./pages/VisaServices/Visa";
 import Visa from "./pages/VisaServices/Visa";
+import FlightBooking from "./pages/FlightBooking/FlightBooking";
 
 // import FlightBooking from "./pages/FlightBooking/FlightBooking";
 // import CyberServices from "./pages/CyberServices/CyberServices";
@@ -34,10 +35,10 @@ function App() {
           <Route path="/visa" element={<Visa/>} />
 
           {/* Flight Booking */}
-          {/* <Route
-            path="/flight-booking"
+          <Route
+            path="/flights"
             element={<FlightBooking />}
-          /> */}
+          />
 
           {/* Cyber Services */}
           {/* <Route

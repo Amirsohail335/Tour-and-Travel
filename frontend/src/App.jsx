@@ -13,7 +13,7 @@ import CyberServices from "./pages/CyberServices/CyberServices";
 
 // import FlightBooking from "./pages/FlightBooking/FlightBooking";
 // import CyberServices from "./pages/CyberServices/CyberServices";
-// import Contact from "./pages/Contact/Contact";
+import Contact from "./pages/Contact/Contact";
 
 function App() {
   return (
@@ -48,10 +48,10 @@ function App() {
           />
 
           {/* Contact */}
-          {/* <Route
+          <Route
             path="/contact"
             element={<Contact />}
-          /> */}
+          />
         </Route>
       </Routes>
     </BrowserRouter>
